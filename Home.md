@@ -10,18 +10,10 @@
 ### Heading 3
 [Welcome to the TechnicalWriting wiki!](https://www.youtube.com/watch?v=3c-iBn73dDE)
 
+[![Watch the video](https://img.youtube.com/vi/https://www.youtube.com/watch?v=d8fXEhWy_rY/hqdefault.jpg)](https://www.youtube.com/embed/https://www.youtube.com/watch?v=d8fXEhWy_rY)
 
+[<img src="https://img.youtube.com/vi/https://www.youtube.com/watch?v=d8fXEhWy_rY/hqdefault.jpg" width="600" height="300"
+/>](https://www.youtube.com/embed/https://www.youtube.com/watch?v=d8fXEhWy_rY)
 
-
-
-<!-- blank line -->
-
-<figure class="video_container">
-
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/ftOBvusMHjQ?si=DzwGdYnD7jYm-Rbg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-
-</figure>
-
-<!-- blank line -->
 
 
