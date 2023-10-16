@@ -11,10 +11,9 @@
 [Welcome to the TechnicalWriting wiki!](https://www.youtube.com/watch?v=3c-iBn73dDE)
 
 
+<!-- blank line -->
 <figure class="video_container">
-
-  <iframe src="https://youtu.be/_PPWWRV6gbA?si=vFok06bFaQzCIFxn" frameborder="0" allowfullscreen="true"> 
-  </iframe>
-
+  <iframe src="https://www.youtube.com/embed/_PPWWRV6gbA?si=vFok06bFaQzCIFxn"  frameborder="0" allowfullscreen="true"> </iframe>
 </figure>
+<!-- blank line -->
 
