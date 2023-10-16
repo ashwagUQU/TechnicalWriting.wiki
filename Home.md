@@ -13,7 +13,7 @@
 
 <figure class="video_container">
 
-  <iframe src="https://www.youtube.com/watch?v=_PPWWRV6gbA" frameborder="0" allowfullscreen="true"> 
+  <iframe src="https://youtu.be/_PPWWRV6gbA?si=vFok06bFaQzCIFxn" frameborder="0" allowfullscreen="true"> 
   </iframe>
 
 </figure>
